@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Kolker+Brush&display=swap');
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background-image: url(b8133291bb6a58376a63915e81716dc6.jpeg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        text-align: center;
+        
+    }
+    table{
+           backdrop-filter: blur(7px);
+
+        font-family: arial,  sans-serif;
+        border-collapse: collapse;
+        width: 100%;
+        height: 100vh;
+        color: #ffffff;
+    }
+
+    td, th{
+       font-family: "Kolker Brush", cursive;
+        border: 1px solid #ffffff;
+        text-align: center;
+        padding: 8px;
+    }
